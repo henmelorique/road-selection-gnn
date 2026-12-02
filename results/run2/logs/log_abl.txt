@@ -1,0 +1,433 @@
+/home/claude/rs25/pacote/grafo 30.0 strokes 18483 match stroke_comp 0.9
+/home/claude/rs25/pacote/grafo_ms 30.0 strokes 872 match stroke_comp 0.9178
+/home/claude/rs25/pacote/grafo 60.0 strokes 17426 match stroke_comp 0.974
+/home/claude/rs25/pacote/grafo_ms 60.0 strokes 802 match stroke_comp 0.956
+/home/claude/rs25/pacote/grafo_ms 45.0 strokes 823 match stroke_comp 1.0
+/usr/local/lib/python3.13/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+rf RS 2970 s0: auc=0.917  5s
+mlp RS 2970 s0: auc=0.922 ep=139 161s
+gnn RS 2970 s0: auc=0.943 ep=125 258s
+rf RS 2970 s1: auc=0.916  10s
+/usr/local/lib/python3.13/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+rf RS 2970 s0: auc=0.900  4s
+mlp RS 2970 s0: auc=0.911 ep=205 120s
+gnn RS 2970 s0: auc=0.921 ep=148 113s
+rf RS 2970 s1: auc=0.901  4s
+mlp RS 2970 s1: auc=0.906 ep=284 170s
+gnn RS 2970 s1: auc=0.918 ep=176 132s
+rf RS 2970 s2: auc=0.900  5s
+mlp RS 2970 s2: auc=0.912 ep=218 135s
+gnn RS 2970 s2: auc=0.928 ep=128 95s
+rf RS 2971 s0: auc=0.918  4s
+mlp RS 2971 s0: auc=0.911 ep=50 29s
+gnn RS 2971 s0: auc=0.927 ep=128 95s
+rf RS 2971 s1: auc=0.907  3s
+mlp RS 2971 s1: auc=0.925 ep=85 51s
+gnn RS 2971 s1: auc=0.932 ep=93 72s
+rf RS 2971 s2: auc=0.920  4s
+mlp RS 2971 s2: auc=0.911 ep=53 31s
+gnn RS 2971 s2: auc=0.914 ep=56 43s
+rf RS 2986 s0: auc=0.919  4s
+mlp RS 2986 s0: auc=0.906 ep=58 34s
+gnn RS 2986 s0: auc=0.935 ep=135 99s
+rf RS 2986 s1: auc=0.916  4s
+mlp RS 2986 s1: auc=0.914 ep=89 54s
+gnn RS 2986 s1: auc=0.927 ep=92 72s
+rf RS 2986 s2: auc=0.917  4s
+mlp RS 2986 s2: auc=0.921 ep=149 88s
+gnn RS 2986 s2: auc=0.929 ep=100 71s
+rf RS 2987 s0: auc=0.916  4s
+mlp RS 2987 s0: auc=0.921 ep=155 90s
+gnn RS 2987 s0: auc=0.927 ep=110 79s
+rf RS 2987 s1: auc=0.908  5s
+mlp RS 2987 s1: auc=0.922 ep=300 178s
+gnn RS 2987 s1: auc=0.927 ep=90 68s
+rf RS 2987 s2: auc=0.918  5s
+mlp RS 2987 s2: auc=0.922 ep=134 80s
+gnn RS 2987 s2: auc=0.926 ep=107 80s
+rf RS 2999 s0: auc=0.909  3s
+mlp RS 2999 s0: auc=0.915 ep=58 34s
+gnn RS 2999 s0: auc=0.915 ep=112 83s
+rf RS 2999 s1: auc=0.911  3s
+mlp RS 2999 s1: auc=0.916 ep=238 133s
+gnn RS 2999 s1: auc=0.921 ep=146 105s
+rf RS 2999 s2: auc=0.912  4s
+mlp RS 2999 s2: auc=0.917 ep=106 60s
+gnn RS 2999 s2: auc=0.915 ep=124 92s
+rf RS 3000 s0: auc=0.827  4s
+mlp RS 3000 s0: auc=0.807 ep=57 35s
+gnn RS 3000 s0: auc=0.842 ep=114 92s
+rf RS 3000 s1: auc=0.820  4s
+mlp RS 3000 s1: auc=0.823 ep=183 114s
+gnn RS 3000 s1: auc=0.837 ep=110 81s
+rf RS 3000 s2: auc=0.814  5s
+mlp RS 3000 s2: auc=0.809 ep=52 30s
+gnn RS 3000 s2: auc=0.836 ep=111 83s
+rf MS 2722 s0: auc=0.786  6s
+mlp MS 2722 s0: auc=0.772 ep=51 32s
+gnn MS 2722 s0: auc=0.834 ep=134 104s
+rf MS 2722 s1: auc=0.786  5s
+mlp MS 2722 s1: auc=0.802 ep=259 152s
+gnn MS 2722 s1: auc=0.843 ep=156 115s
+rf MS 2722 s2: auc=0.778  6s
+mlp MS 2722 s2: auc=0.776 ep=52 31s
+gnn MS 2722 s2: auc=0.833 ep=107 77s
+/usr/local/lib/python3.13/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.13/site-packages/pandas/core/indexes/base.py", line 3641, in get_loc
+    return self._engine.get_loc(casted_key)
+           ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^
+  File "pandas/_libs/index.pyx", line 168, in pandas._libs.index.IndexEngine.get_loc
+  File "pandas/_libs/index.pyx", line 197, in pandas._libs.index.IndexEngine.get_loc
+  File "pandas/_libs/hashtable_class_helper.pxi", line 7668, in pandas._libs.hashtable.PyObjectHashTable.get_item
+  File "pandas/_libs/hashtable_class_helper.pxi", line 7676, in pandas._libs.hashtable.PyObjectHashTable.get_item
+KeyError: 'stroke_comp'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/claude/grupo_b/run_preds.py", line 36, in <module>
+    for c in LOG: X[c] = np.log1p(X[c] * (1e4 if c == 'betweenness' else 1))
+                                  ~^^^
+  File "/usr/local/lib/python3.13/site-packages/pandas/core/frame.py", line 4378, in __getitem__
+    indexer = self.columns.get_loc(key)
+  File "/usr/local/lib/python3.13/site-packages/pandas/core/indexes/base.py", line 3648, in get_loc
+    raise KeyError(key) from err
+KeyError: 'stroke_comp'
+/usr/local/lib/python3.13/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.13/site-packages/pandas/core/indexes/base.py", line 3641, in get_loc
+    return self._engine.get_loc(casted_key)
+           ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^
+  File "pandas/_libs/index.pyx", line 168, in pandas._libs.index.IndexEngine.get_loc
+  File "pandas/_libs/index.pyx", line 197, in pandas._libs.index.IndexEngine.get_loc
+  File "pandas/_libs/hashtable_class_helper.pxi", line 7668, in pandas._libs.hashtable.PyObjectHashTable.get_item
+  File "pandas/_libs/hashtable_class_helper.pxi", line 7676, in pandas._libs.hashtable.PyObjectHashTable.get_item
+KeyError: 'stroke_comp'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/claude/grupo_b/run_preds.py", line 36, in <module>
+    for c in LOG: X[c] = np.log1p(X[c] * (1e4 if c == 'betweenness' else 1))
+                                  ~^^^
+  File "/usr/local/lib/python3.13/site-packages/pandas/core/frame.py", line 4378, in __getitem__
+    indexer = self.columns.get_loc(key)
+  File "/usr/local/lib/python3.13/site-packages/pandas/core/indexes/base.py", line 3648, in get_loc
+    raise KeyError(key) from err
+KeyError: 'stroke_comp'
+/usr/local/lib/python3.13/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+rf RS 2970 s0: auc=0.943  4s
+mlp RS 2970 s0: auc=0.947 ep=164 98s
+gnn RS 2970 s0: auc=0.959 ep=149 113s
+rf RS 2970 s1: auc=0.943  5s
+mlp RS 2970 s1: auc=0.944 ep=183 109s
+gnn RS 2970 s1: auc=0.960 ep=129 96s
+rf RS 2970 s2: auc=0.941  4s
+mlp RS 2970 s2: auc=0.945 ep=148 89s
+gnn RS 2970 s2: auc=0.956 ep=119 89s
+rf RS 2971 s0: auc=0.938  4s
+mlp RS 2971 s0: auc=0.936 ep=81 46s
+gnn RS 2971 s0: auc=0.948 ep=146 113s
+rf RS 2971 s1: auc=0.932  4s
+mlp RS 2971 s1: auc=0.935 ep=90 56s
+gnn RS 2971 s1: auc=0.941 ep=119 98s
+rf RS 2971 s2: auc=0.937  4s
+mlp RS 2971 s2: auc=0.935 ep=99 61s
+gnn RS 2971 s2: auc=0.948 ep=138 118s
+rf RS 2986 s0: auc=0.942  4s
+mlp RS 2986 s0: auc=0.942 ep=203 127s
+gnn RS 2986 s0: auc=0.944 ep=116 90s
+rf RS 2986 s1: auc=0.943  4s
+mlp RS 2986 s1: auc=0.938 ep=86 54s
+gnn RS 2986 s1: auc=0.949 ep=105 80s
+rf RS 2986 s2: auc=0.942  4s
+mlp RS 2986 s2: auc=0.941 ep=164 94s
+gnn RS 2986 s2: auc=0.945 ep=121 86s
+rf RS 2987 s0: auc=0.942  4s
+mlp RS 2987 s0: auc=0.943 ep=164 95s
+gnn RS 2987 s0: auc=0.951 ep=116 83s
+rf RS 2987 s1: auc=0.942  4s
+mlp RS 2987 s1: auc=0.944 ep=89 50s
+gnn RS 2987 s1: auc=0.952 ep=148 107s
+rf RS 2987 s2: auc=0.943  5s
+mlp RS 2987 s2: auc=0.944 ep=164 99s
+gnn RS 2987 s2: auc=0.951 ep=129 100s
+rf RS 2999 s0: auc=0.942  3s
+mlp RS 2999 s0: auc=0.949 ep=130 73s
+gnn RS 2999 s0: auc=0.955 ep=146 107s
+rf RS 2999 s1: auc=0.947  3s
+mlp RS 2999 s1: auc=0.951 ep=127 74s
+gnn RS 2999 s1: auc=0.954 ep=123 86s
+rf RS 2999 s2: auc=0.949  3s
+mlp RS 2999 s2: auc=0.951 ep=194 118s
+gnn RS 2999 s2: auc=0.957 ep=129 97s
+rf RS 3000 s0: auc=0.949  4s
+mlp RS 3000 s0: auc=0.943 ep=145 89s
+gnn RS 3000 s0: auc=0.959 ep=128 99s
+rf RS 3000 s1: auc=0.948  4s
+mlp RS 3000 s1: auc=0.941 ep=135 82s
+gnn RS 3000 s1: auc=0.960 ep=141 108s
+rf RS 3000 s2: auc=0.944  5s
+mlp RS 3000 s2: auc=0.939 ep=147 85s
+gnn RS 3000 s2: auc=0.959 ep=129 93s
+rf MS 2722 s0: auc=0.877  5s
+mlp MS 2722 s0: auc=0.875 ep=139 80s
+gnn MS 2722 s0: auc=0.896 ep=130 94s
+rf MS 2722 s1: auc=0.880  4s
+/usr/local/lib/python3.13/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+mlp MS 2722 s1: auc=0.886 ep=97 57s
+gnn MS 2722 s1: auc=0.889 ep=131 95s
+rf MS 2722 s2: auc=0.872  5s
+mlp MS 2722 s2: auc=0.871 ep=152 88s
+gnn MS 2722 s2: auc=0.893 ep=129 99s
+/usr/local/lib/python3.13/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.13/site-packages/pandas/core/indexes/base.py", line 3641, in get_loc
+    return self._engine.get_loc(casted_key)
+           ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^
+  File "pandas/_libs/index.pyx", line 168, in pandas._libs.index.IndexEngine.get_loc
+  File "pandas/_libs/index.pyx", line 197, in pandas._libs.index.IndexEngine.get_loc
+  File "pandas/_libs/hashtable_class_helper.pxi", line 7668, in pandas._libs.hashtable.PyObjectHashTable.get_item
+  File "pandas/_libs/hashtable_class_helper.pxi", line 7676, in pandas._libs.hashtable.PyObjectHashTable.get_item
+KeyError: 'stroke_comp'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/claude/grupo_b/run_preds.py", line 36, in <module>
+    for c in LOG: X[c] = np.log1p(X[c] * (1e4 if c == 'betweenness' else 1))
+                                  ~^^^
+  File "/usr/local/lib/python3.13/site-packages/pandas/core/frame.py", line 4378, in __getitem__
+    indexer = self.columns.get_loc(key)
+  File "/usr/local/lib/python3.13/site-packages/pandas/core/indexes/base.py", line 3648, in get_loc
+    raise KeyError(key) from err
+KeyError: 'stroke_comp'
+/usr/local/lib/python3.13/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+rf RS 2970 s0: auc=0.943  4s
+mlp RS 2970 s0: auc=0.948 ep=159 95s
+gnn RS 2970 s0: auc=0.958 ep=146 111s
+rf RS 2970 s1: auc=0.945  5s
+mlp RS 2970 s1: auc=0.945 ep=198 120s
+gnn RS 2970 s1: auc=0.960 ep=106 78s
+rf RS 2970 s2: auc=0.943  4s
+mlp RS 2970 s2: auc=0.945 ep=172 103s
+gnn RS 2970 s2: auc=0.956 ep=112 90s
+rf RS 2971 s0: auc=0.940  4s
+mlp RS 2971 s0: auc=0.938 ep=81 49s
+gnn RS 2971 s0: auc=0.949 ep=134 100s
+rf RS 2971 s1: auc=0.932  3s
+mlp RS 2971 s1: auc=0.937 ep=90 50s
+gnn RS 2971 s1: auc=0.944 ep=107 75s
+rf RS 2971 s2: auc=0.939  4s
+mlp RS 2971 s2: auc=0.937 ep=98 58s
+gnn RS 2971 s2: auc=0.943 ep=84 60s
+rf RS 2986 s0: auc=0.942  4s
+mlp RS 2986 s0: auc=0.947 ep=167 99s
+gnn RS 2986 s0: auc=0.949 ep=118 93s
+rf RS 2986 s1: auc=0.943  4s
+mlp RS 2986 s1: auc=0.943 ep=86 52s
+gnn RS 2986 s1: auc=0.951 ep=122 92s
+rf RS 2986 s2: auc=0.942  4s
+mlp RS 2986 s2: auc=0.943 ep=87 53s
+gnn RS 2986 s2: auc=0.949 ep=107 83s
+rf RS 2987 s0: auc=0.938  5s
+mlp RS 2987 s0: auc=0.945 ep=156 92s
+gnn RS 2987 s0: auc=0.951 ep=118 93s
+rf RS 2987 s1: auc=0.938  5s
+mlp RS 2987 s1: auc=0.944 ep=89 55s
+gnn RS 2987 s1: auc=0.950 ep=130 99s
+rf RS 2987 s2: auc=0.939  5s
+mlp RS 2987 s2: auc=0.944 ep=191 116s
+gnn RS 2987 s2: auc=0.951 ep=120 91s
+rf RS 2999 s0: auc=0.944  4s
+mlp RS 2999 s0: auc=0.947 ep=164 97s
+gnn RS 2999 s0: auc=0.953 ep=118 87s
+rf RS 2999 s1: auc=0.947  3s
+mlp RS 2999 s1: auc=0.951 ep=127 74s
+gnn RS 2999 s1: auc=0.954 ep=123 91s
+rf RS 2999 s2: auc=0.949  4s
+mlp RS 2999 s2: auc=0.951 ep=191 111s
+gnn RS 2999 s2: auc=0.956 ep=128 97s
+rf RS 3000 s0: auc=0.950  4s
+mlp RS 3000 s0: auc=0.952 ep=164 98s
+gnn RS 3000 s0: auc=0.963 ep=129 100s
+rf RS 3000 s1: auc=0.950  4s
+mlp RS 3000 s1: auc=0.951 ep=148 88s
+gnn RS 3000 s1: auc=0.965 ep=131 98s
+rf RS 3000 s2: auc=0.947  5s
+mlp RS 3000 s2: auc=0.949 ep=159 92s
+gnn RS 3000 s2: auc=0.963 ep=129 95s
+rf MS 2722 s0: auc=0.876  5s
+mlp MS 2722 s0: auc=0.875 ep=187 108s
+gnn MS 2722 s0: auc=0.894 ep=138 107s
+rf MS 2722 s1: auc=0.879  5s
+mlp MS 2722 s1: auc=0.890 ep=147 87s
+gnn MS 2722 s1: auc=0.878 ep=130 95s
+rf MS 2722 s2: auc=0.872  5s
+mlp MS 2722 s2: auc=0.873 ep=156 91s
+gnn MS 2722 s2: auc=0.892 ep=129 98s
+/usr/local/lib/python3.13/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.13/site-packages/pandas/core/indexes/base.py", line 3641, in get_loc
+    return self._engine.get_loc(casted_key)
+           ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^
+  File "pandas/_libs/index.pyx", line 168, in pandas._libs.index.IndexEngine.get_loc
+  File "pandas/_libs/index.pyx", line 197, in pandas._libs.index.IndexEngine.get_loc
+  File "pandas/_libs/hashtable_class_helper.pxi", line 7668, in pandas._libs.hashtable.PyObjectHashTable.get_item
+  File "pandas/_libs/hashtable_class_helper.pxi", line 7676, in pandas._libs.hashtable.PyObjectHashTable.get_item
+KeyError: 'stroke_comp'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/claude/grupo_b/run_preds.py", line 36, in <module>
+    for c in LOG: X[c] = np.log1p(X[c] * (1e4 if c == 'betweenness' else 1))
+                                  ~^^^
+  File "/usr/local/lib/python3.13/site-packages/pandas/core/frame.py", line 4378, in __getitem__
+    indexer = self.columns.get_loc(key)
+  File "/usr/local/lib/python3.13/site-packages/pandas/core/indexes/base.py", line 3648, in get_loc
+    raise KeyError(key) from err
+KeyError: 'stroke_comp'
+DONE
+/usr/local/lib/python3.13/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+rf RS 2970 s0: auc=0.860  2s
+mlp RS 2970 s0: auc=0.877 ep=48 28s
+gnn RS 2970 s0: auc=0.911 ep=300 216s
+rf RS 2970 s1: auc=0.860  1s
+mlp RS 2970 s1: auc=0.871 ep=47 26s
+gnn RS 2970 s1: auc=0.919 ep=254 187s
+rf RS 2970 s2: auc=0.860  1s
+mlp RS 2970 s2: auc=0.877 ep=48 28s
+gnn RS 2970 s2: auc=0.915 ep=253 203s
+rf RS 2971 s0: auc=0.831  2s
+mlp RS 2971 s0: auc=0.830 ep=47 28s
+gnn RS 2971 s0: auc=0.863 ep=83 64s
+rf RS 2971 s1: auc=0.830  1s
+mlp RS 2971 s1: auc=0.830 ep=48 29s
+gnn RS 2971 s1: auc=0.879 ep=231 169s
+rf RS 2971 s2: auc=0.831  1s
+mlp RS 2971 s2: auc=0.830 ep=47 28s
+gnn RS 2971 s2: auc=0.860 ep=82 59s
+rf RS 2986 s0: auc=0.857  1s
+mlp RS 2986 s0: auc=0.857 ep=46 25s
+gnn RS 2986 s0: auc=0.901 ep=300 210s
+rf RS 2986 s1: auc=0.857  1s
+mlp RS 2986 s1: auc=0.857 ep=47 26s
+gnn RS 2986 s1: auc=0.898 ep=244 175s
+rf RS 2986 s2: auc=0.857  1s
+mlp RS 2986 s2: auc=0.857 ep=46 27s
+gnn RS 2986 s2: auc=0.904 ep=211 148s
+rf RS 2987 s0: auc=0.804  1s
+mlp RS 2987 s0: auc=0.801 ep=42 24s
+gnn RS 2987 s0: auc=0.869 ep=291 207s
+rf RS 2987 s1: auc=0.804  2s
+mlp RS 2987 s1: auc=0.804 ep=47 27s
+gnn RS 2987 s1: auc=0.872 ep=265 194s
+rf RS 2987 s2: auc=0.804  2s
+mlp RS 2987 s2: auc=0.804 ep=47 27s
+gnn RS 2987 s2: auc=0.877 ep=244 186s
+rf RS 2999 s0: auc=0.891  1s
+mlp RS 2999 s0: auc=0.886 ep=41 23s
+gnn RS 2999 s0: auc=0.911 ep=248 181s
+rf RS 2999 s1: auc=0.891  1s
+mlp RS 2999 s1: auc=0.897 ep=45 25s
+gnn RS 2999 s1: auc=0.910 ep=264 194s
+rf RS 2999 s2: auc=0.892  1s
+mlp RS 2999 s2: auc=0.897 ep=45 26s
+gnn RS 2999 s2: auc=0.911 ep=247 184s
+rf RS 3000 s0: auc=0.902  1s
+mlp RS 3000 s0: auc=0.902 ep=46 26s
+gnn RS 3000 s0: auc=0.939 ep=216 163s
+rf RS 3000 s1: auc=0.903  1s
+mlp RS 3000 s1: auc=0.902 ep=46 26s
+gnn RS 3000 s1: auc=0.939 ep=231 177s
+rf RS 3000 s2: auc=0.902  1s
+mlp RS 3000 s2: auc=0.902 ep=46 26s
+gnn RS 3000 s2: auc=0.939 ep=236 182s
+rf MS 2722 s0: auc=0.839  2s
+mlp MS 2722 s0: auc=0.839 ep=47 27s
+gnn MS 2722 s0: auc=0.843 ep=288 214s
+rf MS 2722 s1: auc=0.839  1s
+mlp MS 2722 s1: auc=0.839 ep=46 27s
+gnn MS 2722 s1: auc=0.782 ep=270 213s
+rf MS 2722 s2: auc=0.839  1s
+mlp MS 2722 s2: auc=0.839 ep=46 26s
+gnn MS 2722 s2: auc=0.810 ep=210 153s
+/usr/local/lib/python3.13/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+rf RS 2970 s0: auc=0.631  4s
+mlp RS 2970 s0: auc=0.663 ep=44 24s
+gnn RS 2970 s0: auc=0.780 ep=230 160s
+rf RS 2970 s1: auc=0.632  5s
+mlp RS 2970 s1: auc=0.681 ep=153 87s
+gnn RS 2970 s1: auc=0.771 ep=300 223s
+rf RS 2970 s2: auc=0.625  4s
+mlp RS 2970 s2: auc=0.678 ep=100 57s
+gnn RS 2970 s2: auc=0.788 ep=300 234s
+rf RS 2971 s0: auc=0.631  4s
+mlp RS 2971 s0: auc=0.651 ep=45 27s
+gnn RS 2971 s0: auc=0.768 ep=300 238s
+rf RS 2971 s1: auc=0.631  4s
+mlp RS 2971 s1: auc=0.664 ep=79 46s
+gnn RS 2971 s1: auc=0.753 ep=148 107s
+rf RS 2971 s2: auc=0.624  4s
+mlp RS 2971 s2: auc=0.644 ep=44 25s
+gnn RS 2971 s2: auc=0.757 ep=167 123s
+rf RS 2986 s0: auc=0.635  4s
+mlp RS 2986 s0: auc=0.660 ep=45 26s
+gnn RS 2986 s0: auc=0.762 ep=196 152s
+rf RS 2986 s1: auc=0.639  4s
+mlp RS 2986 s1: auc=0.672 ep=124 72s
+gnn RS 2986 s1: auc=0.761 ep=210 162s
+rf RS 2986 s2: auc=0.636  4s
+mlp RS 2986 s2: auc=0.673 ep=245 144s
+gnn RS 2986 s2: auc=0.767 ep=268 204s
+rf RS 2987 s0: auc=0.646  4s
+mlp RS 2987 s0: auc=0.690 ep=44 26s
+gnn RS 2987 s0: auc=0.786 ep=300 238s
+rf RS 2987 s1: auc=0.642  4s
+mlp RS 2987 s1: auc=0.698 ep=149 85s
+gnn RS 2987 s1: auc=0.775 ep=276 215s
+rf RS 2987 s2: auc=0.647  5s
+mlp RS 2987 s2: auc=0.690 ep=125 73s
+/usr/local/lib/python3.13/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+gnn RS 2987 s2: auc=0.780 ep=300 206s
+rf RS 2999 s0: auc=0.626  3s
+mlp RS 2999 s0: auc=0.669 ep=45 25s
+gnn RS 2999 s0: auc=0.747 ep=172 119s
+rf RS 2999 s1: auc=0.616  3s
+mlp RS 2999 s1: auc=0.679 ep=127 69s
+gnn RS 2999 s1: auc=0.751 ep=163 112s
+rf RS 2999 s2: auc=0.629  3s
+mlp RS 2999 s2: auc=0.675 ep=163 91s
+gnn RS 2999 s2: auc=0.758 ep=299 213s
+rf RS 3000 s0: auc=0.608  4s
+mlp RS 3000 s0: auc=0.601 ep=44 23s
+gnn RS 3000 s0: auc=0.718 ep=196 137s
+rf RS 3000 s1: auc=0.591  4s
+mlp RS 3000 s1: auc=0.619 ep=124 69s
+gnn RS 3000 s1: auc=0.723 ep=300 211s
+rf RS 3000 s2: auc=0.599  5s
+mlp RS 3000 s2: auc=0.626 ep=114 67s
+gnn RS 3000 s2: auc=0.720 ep=300 225s
+rf MS 2722 s0: auc=0.592  5s
+mlp MS 2722 s0: auc=0.527 ep=44 26s
+gnn MS 2722 s0: auc=0.623 ep=252 184s
+rf MS 2722 s1: auc=0.578  4s
+mlp MS 2722 s1: auc=0.593 ep=124 71s
+gnn MS 2722 s1: auc=0.619 ep=295 204s
+rf MS 2722 s2: auc=0.560  4s
+mlp MS 2722 s2: auc=0.587 ep=116 65s
+gnn MS 2722 s2: auc=0.584 ep=244 178s

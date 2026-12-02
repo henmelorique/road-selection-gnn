@@ -1,0 +1,209 @@
+/usr/local/lib/python3.13/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+rf RS 2970 s0: auc=0.944  4s
+/usr/local/lib/python3.13/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+lgbm RS 2970 s0: auc=0.943  0s
+mlp RS 2970 s0: auc=0.949 ep=178 107s
+gnn RS 2970 s0: auc=0.961 ep=134 122s
+rf RS 2970 s1: auc=0.945  4s
+/usr/local/lib/python3.13/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+lgbm RS 2970 s1: auc=0.944  0s
+mlp RS 2970 s1: auc=0.944 ep=184 101s
+gnn RS 2970 s1: auc=0.961 ep=107 94s
+rf RS 2970 s2: auc=0.943  4s
+/usr/local/lib/python3.13/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+lgbm RS 2970 s2: auc=0.940  0s
+mlp RS 2970 s2: auc=0.945 ep=148 81s
+gnn RS 2970 s2: auc=0.959 ep=106 91s
+rf RS 2970 s3: auc=0.944  4s
+/usr/local/lib/python3.13/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+lgbm RS 2970 s3: auc=0.941  0s
+mlp RS 2970 s3: auc=0.948 ep=115 64s
+gnn RS 2970 s3: auc=0.961 ep=107 98s
+rf RS 2970 s4: auc=0.946  4s
+/usr/local/lib/python3.13/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+lgbm RS 2970 s4: auc=0.946  0s
+mlp RS 2970 s4: auc=0.950 ep=176 96s
+gnn RS 2970 s4: auc=0.955 ep=147 136s
+rf RS 2971 s0: auc=0.940  3s
+/usr/local/lib/python3.13/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+lgbm RS 2971 s0: auc=0.940  0s
+mlp RS 2971 s0: auc=0.937 ep=81 46s
+gnn RS 2971 s0: auc=0.947 ep=167 149s
+rf RS 2971 s1: auc=0.932  3s
+/usr/local/lib/python3.13/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+lgbm RS 2971 s1: auc=0.933  0s
+mlp RS 2971 s1: auc=0.938 ep=88 54s
+gnn RS 2971 s1: auc=0.941 ep=110 101s
+rf RS 2971 s2: auc=0.940  3s
+/usr/local/lib/python3.13/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+lgbm RS 2971 s2: auc=0.942  0s
+mlp RS 2971 s2: auc=0.936 ep=98 53s
+gnn RS 2971 s2: auc=0.944 ep=85 70s
+rf RS 2971 s3: auc=0.940  4s
+/usr/local/lib/python3.13/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+lgbm RS 2971 s3: auc=0.935  0s
+mlp RS 2971 s3: auc=0.937 ep=83 46s
+gnn RS 2971 s3: auc=0.941 ep=74 69s
+rf RS 2971 s4: auc=0.943  3s
+/usr/local/lib/python3.13/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+lgbm RS 2971 s4: auc=0.943  0s
+mlp RS 2971 s4: auc=0.938 ep=146 86s
+gnn RS 2971 s4: auc=0.949 ep=138 120s
+rf RS 2986 s0: auc=0.942  3s
+/usr/local/lib/python3.13/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+lgbm RS 2986 s0: auc=0.944  0s
+mlp RS 2986 s0: auc=0.945 ep=174 102s
+gnn RS 2986 s0: auc=0.950 ep=146 122s
+rf RS 2986 s1: auc=0.943  4s
+/usr/local/lib/python3.13/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+lgbm RS 2986 s1: auc=0.941  0s
+mlp RS 2986 s1: auc=0.941 ep=86 51s
+gnn RS 2986 s1: auc=0.950 ep=104 92s
+rf RS 2986 s2: auc=0.943  4s
+/usr/local/lib/python3.13/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+lgbm RS 2986 s2: auc=0.945  0s
+mlp RS 2986 s2: auc=0.942 ep=87 52s
+gnn RS 2986 s2: auc=0.948 ep=113 106s
+rf RS 2986 s3: auc=0.946  4s
+/usr/local/lib/python3.13/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+lgbm RS 2986 s3: auc=0.945  0s
+mlp RS 2986 s3: auc=0.939 ep=80 50s
+gnn RS 2986 s3: auc=0.948 ep=104 97s
+rf RS 2986 s4: auc=0.944  4s
+/usr/local/lib/python3.13/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+lgbm RS 2986 s4: auc=0.945  0s
+mlp RS 2986 s4: auc=0.941 ep=96 57s
+gnn RS 2986 s4: auc=0.948 ep=188 160s
+rf RS 2987 s0: auc=0.937  4s
+/usr/local/lib/python3.13/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+lgbm RS 2987 s0: auc=0.940  0s
+mlp RS 2987 s0: auc=0.943 ep=165 100s
+gnn RS 2987 s0: auc=0.951 ep=134 115s
+rf RS 2987 s1: auc=0.936  4s
+/usr/local/lib/python3.13/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+lgbm RS 2987 s1: auc=0.942  0s
+mlp RS 2987 s1: auc=0.943 ep=89 55s
+gnn RS 2987 s1: auc=0.949 ep=131 118s
+rf RS 2987 s2: auc=0.938  4s
+/usr/local/lib/python3.13/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+lgbm RS 2987 s2: auc=0.942  0s
+mlp RS 2987 s2: auc=0.943 ep=191 116s
+gnn RS 2987 s2: auc=0.950 ep=120 104s
+rf RS 2987 s3: auc=0.938  4s
+/usr/local/lib/python3.13/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+lgbm RS 2987 s3: auc=0.937  0s
+mlp RS 2987 s3: auc=0.945 ep=130 80s
+gnn RS 2987 s3: auc=0.954 ep=130 121s
+rf RS 2987 s4: auc=0.939  4s
+/usr/local/lib/python3.13/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+lgbm RS 2987 s4: auc=0.942  0s
+mlp RS 2987 s4: auc=0.943 ep=186 109s
+gnn RS 2987 s4: auc=0.949 ep=138 127s
+rf RS 2999 s0: auc=0.943  3s
+/usr/local/lib/python3.13/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+lgbm RS 2999 s0: auc=0.947  0s
+mlp RS 2999 s0: auc=0.948 ep=164 96s
+gnn RS 2999 s0: auc=0.955 ep=147 124s
+rf RS 2999 s1: auc=0.948  3s
+/usr/local/lib/python3.13/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+lgbm RS 2999 s1: auc=0.949  0s
+mlp RS 2999 s1: auc=0.949 ep=85 51s
+gnn RS 2999 s1: auc=0.954 ep=123 106s
+rf RS 2999 s2: auc=0.949  3s
+/usr/local/lib/python3.13/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+lgbm RS 2999 s2: auc=0.951  0s
+mlp RS 2999 s2: auc=0.950 ep=191 112s
+gnn RS 2999 s2: auc=0.957 ep=113 95s
+rf RS 2999 s3: auc=0.950  3s
+/usr/local/lib/python3.13/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+lgbm RS 2999 s3: auc=0.951  0s
+mlp RS 2999 s3: auc=0.951 ep=127 74s
+gnn RS 2999 s3: auc=0.955 ep=102 88s
+rf RS 2999 s4: auc=0.946  3s
+/usr/local/lib/python3.13/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+lgbm RS 2999 s4: auc=0.948  0s
+mlp RS 2999 s4: auc=0.951 ep=118 66s
+gnn RS 2999 s4: auc=0.954 ep=138 113s
+mlp RS 3000 s0: auc=0.950 ep=139 78s
+rf RS 3000 s1: auc=0.949  4s
+/usr/local/lib/python3.13/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+lgbm RS 3000 s1: auc=0.949  0s
+mlp RS 3000 s1: auc=0.952 ep=157 88s
+gnn RS 3000 s1: auc=0.964 ep=131 107s
+rf RS 3000 s2: auc=0.949  4s
+/usr/local/lib/python3.13/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+lgbm RS 3000 s2: auc=0.947  0s
+mlp RS 3000 s2: auc=0.947 ep=139 76s
+gnn RS 3000 s2: auc=0.963 ep=130 101s
+rf RS 3000 s3: auc=0.952  4s
+/usr/local/lib/python3.13/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+lgbm RS 3000 s3: auc=0.947  0s
+mlp RS 3000 s3: auc=0.950 ep=134 73s
+gnn RS 3000 s3: auc=0.965 ep=145 117s
+rf RS 3000 s4: auc=0.950  4s
+/usr/local/lib/python3.13/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+lgbm RS 3000 s4: auc=0.945  0s
+mlp RS 3000 s4: auc=0.950 ep=159 83s
+/usr/local/lib/python3.13/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+gnn RS 3000 s4: auc=0.961 ep=139 98s
+rf MS 2722 s0: auc=0.876  5s
+/usr/local/lib/python3.13/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+lgbm MS 2722 s0: auc=0.878  0s
+mlp MS 2722 s0: auc=0.867 ep=163 94s
+gnn MS 2722 s0: auc=0.897 ep=117 87s
+rf MS 2722 s1: auc=0.883  5s
+/usr/local/lib/python3.13/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+lgbm MS 2722 s1: auc=0.882  0s
+mlp MS 2722 s1: auc=0.887 ep=97 55s
+gnn MS 2722 s1: auc=0.885 ep=127 90s
+rf MS 2722 s2: auc=0.872  5s
+/usr/local/lib/python3.13/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+lgbm MS 2722 s2: auc=0.870  0s
+mlp MS 2722 s2: auc=0.868 ep=191 108s
+gnn MS 2722 s2: auc=0.894 ep=129 91s
+rf MS 2722 s3: auc=0.872  4s
+/usr/local/lib/python3.13/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+lgbm MS 2722 s3: auc=0.879  0s
+mlp MS 2722 s3: auc=0.860 ep=134 74s
+gnn MS 2722 s3: auc=0.864 ep=145 104s
+rf MS 2722 s4: auc=0.873  5s
+/usr/local/lib/python3.13/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+lgbm MS 2722 s4: auc=0.879  0s
+mlp MS 2722 s4: auc=0.869 ep=200 117s
+gnn MS 2722 s4: auc=0.888 ep=137 98s

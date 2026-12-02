@@ -1,0 +1,6 @@
+__pycache__/
+.ipynb_checkpoints/
+notebooks/resultados*/
+data/25k/
+data/100k/
+*.pyc

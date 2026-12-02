@@ -1,0 +1,25 @@
+# Ambiente para o projeto "Seleção de vias com GNN" (RTX 4080 SUPER, CUDA 12.x)
+# Criar:   conda env create -f environment.yml
+# Ativar:  conda activate gnn-vias
+name: gnn-vias
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - pip
+  - numpy=1.26
+  - pandas=2.2
+  - scikit-learn=1.5
+  - scipy=1.13
+  - networkx=3.3
+  - geopandas=1.0       # só para o pré-processamento (grafo.py)
+  - shapely=2.0
+  - pyogrio=0.9
+  - matplotlib=3.9
+  - jupyterlab=4.2
+  - ipykernel
+  - tqdm
+  - pip:
+      - --extra-index-url https://download.pytorch.org/whl/cu124
+      - torch==2.5.1
+      - torch_geometric==2.6.1
